@@ -1,0 +1,6 @@
+{
+  "name": "ZipForge",
+  "description": "যেকোনো ZIP ফাইল বিশ্লেষণ করুন, অনুপস্থিত ফাইল ও ম্যাটেরিয়াল দেখুন, লাইভ প্রিভিউ চালান এবং প্রস্তুত Android স্টুডিও প্রজেক্ট তৈরি করুন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
